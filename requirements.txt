@@ -1,0 +1,2 @@
+flask>=3.0
+# pynq is preinstalled on the PYNQ-Z2 image; only needed for --bitstream
